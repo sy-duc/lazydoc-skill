@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+.venv/
+venv/
+
+# Sản phẩm sinh ra khi chạy skill trên file thử
+lazydoc-output/
+.lazydoc-work/
+# Glossary dự án tạo ra khi chạy skill ngay trong repo
+.lazydoc/
+
+# Bản skill đóng gói để gửi người dùng (tạo lại bằng tools/deploy.py + zip)
+*.zip
+
+# Kết quả chạy thử end-to-end / bench: transcript phiên Claude, có đường dẫn máy và nội dung tài liệu
+*.jsonl
+bench/summarize/runs/
+bench/summarize/corpus/
+
+# Cài đặt Claude Code riêng của từng máy
+.claude/settings.local.json
+
+# Biến môi trường, log
+.env
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# File tạm của Office
+~$*

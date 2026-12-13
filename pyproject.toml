@@ -1,0 +1,18 @@
+[project]
+name = "lazydoc-core"
+version = "0.1.0"
+description = "Lõi xử lý tài liệu (extract, markdown, reinject) cho skill lazydoc"
+requires-python = ">=3.10"
+# Deps runtime được ghim trong requirements.lock (bootstrap cài vào ~/.lazydoc/venv).
+# Version phát hành lấy từ lazydoc_core/__init__.py (__version__), không phải trường dưới.
+dependencies = []
+
+[project.optional-dependencies]
+# markdown-it-py: parser CommonMark dùng trong test để kiểm tra output render đúng cấu trúc
+dev = ["pytest>=7.0", "markdown-it-py>=4.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-m 'not slow'"
+markers = ["slow: test chậm/cần mạng (cài venv thật) — chạy bằng: pytest -m slow"]

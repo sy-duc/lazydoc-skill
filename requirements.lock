@@ -1,0 +1,11 @@
+# Deps runtime của plugin lazydoc.
+# Ghim theo bộ version đang chạy ổn ở tool LazyDoc cũ. Chỉ ghim deps trực tiếp; deps bắc cầu do pip
+# giải quyết. PDF dùng PyMuPDF (đã bỏ pdfplumber/pdfminer.six).
+# Đổi file này → hash đổi → `doctor` báo "outdated" và `setup` cài lại.
+lxml==6.1.0
+openpyxl==3.1.5
+Pillow==12.2.0
+PyMuPDF==1.27.2.3
+python-docx==1.2.0
+python-pptx==1.0.2
+xlrd==2.0.2
